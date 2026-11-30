@@ -1,0 +1,54 @@
+[
+    {
+        "name": "oop",
+        "credits": 3,
+        "grades": [
+            90.0,
+            {
+                "name": "Quiz2",
+                "grade": 90.0,
+                "weight": 10.0
+            }
+        ]
+    },
+    {
+        "name": "Calculus",
+        "credits": 3,
+        "grades": [
+            90.0
+        ]
+    },
+    {
+        "name": "Fisica",
+        "credits": 3,
+        "grades": [
+            90.0
+        ]
+    },
+    {
+        "name": "Pillo class",
+        "credits": 3,
+        "grades": [
+            {
+                "name": "Quiz1",
+                "grade": 85.0,
+                "weight": 10.0
+            },
+            {
+                "name": "Exam1",
+                "grade": 99.0,
+                "weight": 25.0
+            },
+            {
+                "name": "Writting Assignment",
+                "grade": 80.0,
+                "weight": 15.0
+            },
+            {
+                "name": "Examen 2",
+                "grade": 80.0,
+                "weight": 15.0
+            }
+        ]
+    }
+]
